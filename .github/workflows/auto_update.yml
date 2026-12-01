@@ -61,6 +61,7 @@ jobs:
       run: |
         kubebuilder alpha update \
           --from-branch master \
+          --from-version v4.16.0 \
           --force \
           --push \
           --restore-path .github/workflows \
